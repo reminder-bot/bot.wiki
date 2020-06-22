@@ -11,11 +11,11 @@ Provide an alternative user or channel to send the reminder to. By default, this
 
 ### time of reminder
 
-The time that the first reminder should be set for. Supports our standard displacement format and absolute format
+The time that the first reminder should be set for. Supports our [displacement format](https://github.com/reminder-bot/bot/wiki/Time-Processing#displacement-format) and [absolute format](https://github.com/reminder-bot/bot/wiki/Time-Processing#absolute-format)
 
 ### interval
 
-The time between reminders sending. Supports our standard displacement format. Must be greater than 800 seconds
+The time between reminders sending. Supports our [displacement format](https://github.com/reminder-bot/bot/wiki/Time-Processing#displacement-format). Must be greater than 800 seconds
 
 ### message
 
