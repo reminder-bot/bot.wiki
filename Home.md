@@ -14,7 +14,7 @@ Here you can find further details about commands, troubleshooting tips and more.
 * This is not enabled on the officially hosted bot, but can be configured on a self-hosted bot
 
 **What permissions does this bot need?**
-* Reminder Bot requires Manage Webhook, Send Messages, Read Messages and Embed Links
+* Reminder Bot requires `Manage Webhook`, `Send Messages`, `Read Messages` and `Embed Links`
 
 **How can I remind a role?**
 * You can tag a role inside the message section of a reminder if the role has `Allow anyone to @mention this role` enabled in it's settings
