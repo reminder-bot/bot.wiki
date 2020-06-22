@@ -24,7 +24,7 @@ The message to be sent when the reminder occurs
 ## Notes
 
 * This command is not recommended. Use the newer and more intuitive natural command or the web dashboard instead
-* This command is internally identical to the remind command, except it takes one more parameter
+* This command is internally identical to the [remind](https://github.com/reminder-bot/bot/wiki/remind) command, except it takes one more parameter
 
 ## Bugs
 
