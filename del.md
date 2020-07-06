@@ -10,3 +10,7 @@ The `del` command does not accept any arguments
 
 * The `del` command shows reminders from all channels in a fixed format
 * After using the `del` command, you can type a list of numbers to specify which reminders to delete
+
+## Bugs
+
+* No bugs yet
